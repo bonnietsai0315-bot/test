@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的個人網站 | 創作者 · 設計師</title>
+  <meta name="description" content="個人網站，展示個人經歷、作品集與技能。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Nav -->
+  <nav id="navbar">
+    <div class="nav-logo">Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="#hero">首頁</a></li>
+      <li><a href="#about">關於我</a></li>
+      <li><a href="#experience">經歷</a></li>
+      <li><a href="#works">作品</a></li>
+      <li><a href="#skills">技能</a></li>
+      <li><a href="#contact">聯絡</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="選單"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="parallax-layer layer-geo-1" data-speed="0.3">
+      <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="300" cy="300" r="280" fill="none" stroke="rgba(99,102,241,0.12)" stroke-width="1" />
+        <circle cx="300" cy="300" r="200" fill="none" stroke="rgba(99,102,241,0.08)" stroke-width="1" />
+        <circle cx="300" cy="300" r="120" fill="none" stroke="rgba(99,102,241,0.05)" stroke-width="1" />
+      </svg>
+    </div>
+    <div class="parallax-layer layer-geo-2" data-speed="0.5">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="200,20 380,380 20,380" fill="none" stroke="rgba(245,158,11,0.1)" stroke-width="1" />
+        <polygon points="200,80 320,320 80,320" fill="none" stroke="rgba(245,158,11,0.06)" stroke-width="1" />
+      </svg>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal">你好，我是</p>
+      <h1 class="hero-name reveal">
+        <span class="name-line">Bonnie</span>
+        <span class="name-line accent-text">Tsai</span>
+      </h1>
+      <p class="hero-title reveal">
+        <span class="typing-text" id="typingText"></span><span class="cursor">|</span>
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#works" class="btn-primary">查看作品</a>
+        <a href="#contact" class="btn-outline">聯絡我</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg></div>
+    </div>
+    <div class="geo-float geo-1"></div>
+    <div class="geo-float geo-2"></div>
+    <div class="geo-float geo-3"></div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">About</span>
+        <h2 class="section-title">關於我</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-wrap fade-in">
+          <div class="about-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="80" r="40" fill="rgba(99,102,241,0.6)" />
+                <ellipse cx="100" cy="165" rx="60" ry="40" fill="rgba(99,102,241,0.4)" />
+              </svg>
+            </div>
+          </div>
+          <div class="avatar-badge"><span>✦</span> 歡迎來到我的網站</div>
+        </div>
+        <div class="about-text fade-in">
+          <p class="about-intro">我是一位充滿熱情的<strong>創作者 / 設計師 / 開發者</strong>，喜歡用視覺語言說故事，將想法轉化為令人印象深刻的作品。</p>
+          <p class="about-desc">目前專注於網頁設計、UI/UX 與前端開發。我相信好的設計不只是美麗的外表，更是能解決問題、帶來價值的工具。</p>
+          <div class="about-stats">
+            <div class="stat-item"><span class="stat-number" data-target="5">0</span><span class="stat-label">年經驗</span>
+            </div>
+            <div class="stat-item"><span class="stat-number" data-target="30">0</span><span
+                class="stat-label">完成專案</span></div>
+            <div class="stat-item"><span class="stat-number" data-target="20">0</span><span
+                class="stat-label">滿意客戶</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-bg-text" aria-hidden="true">ABOUT</div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Journey</span>
+        <h2 class="section-title">個人經歷</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item fade-in" data-side="left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2024 — 至今</span>
+            <h3 class="timeline-role">資深前端工程師</h3>
+            <p class="timeline-place">某某科技有限公司</p>
+            <p class="timeline-desc">負責公司核心產品前端架構設計，帶領團隊推動 UI 現代化改造，提升整體使用者體驗。</p>
+            <div class="timeline-tags"><span>React</span><span>TypeScript</span><span>UI Design</span></div>
+          </div>
+        </div>
+        <div class="timeline-item fade-in" data-side="right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2022 — 2024</span>
+            <h3 class="timeline-role">UI/UX 設計師</h3>
+            <p class="timeline-place">某某設計工作室</p>
+            <p class="timeline-desc">參與多個品牌的視覺識別系統設計，從使用者研究到高保真原型，全流程獨立完成。</p>
+            <div class="timeline-tags"><span>Figma</span><span>User Research</span><span>Prototyping</span></div>
+          </div>
+        </div>
+        <div class="timeline-item fade-in" data-side="left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2020 — 2022</span>
+            <h3 class="timeline-role">視覺設計師（自由接案）</h3>
+            <p class="timeline-place">Freelance</p>
+            <p class="timeline-desc">協助多位客戶建立品牌視覺形象，承接平面設計、網站設計等各類專案。</p>
+            <div class="timeline-tags"><span>Illustrator</span><span>Brand Identity</span><span>Web Design</span></div>
+          </div>
+        </div>
+        <div class="timeline-item fade-in" data-side="right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2016 — 2020</span>
+            <h3 class="timeline-role">設計學系 學士</h3>
+            <p class="timeline-place">國立臺北商業大學</p>
+            <p class="timeline-desc">主修工業設計，輔修數位媒體。畢業製作榮獲系展最佳設計獎。</p>
+            <div class="timeline-tags"><span>工業設計</span><span>數位媒體</span><span>設計思考</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-bg-text" aria-hidden="true">JOURNEY</div>
+  </section>
+
+  <!-- Works -->
+  <section id="works">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">作品集</h2>
+      </div>
+      <div class="works-filter">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="web">網頁設計</button>
+        <button class="filter-btn" data-filter="brand">品牌設計</button>
+        <button class="filter-btn" data-filter="app">應用程式</button>
+      </div>
+      <div class="works-grid" id="worksGrid">
+        <div class="work-card fade-in" data-category="web">
+          <div class="work-img" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)">
+            <div class="work-overlay"><button class="work-view-btn" data-work="0">查看詳情</button></div>
+            <span class="work-num">01</span>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">網頁設計</span>
+            <h3 class="work-title">品牌官方網站重設計</h3>
+            <p class="work-desc">為某電商品牌重新打造官方網站，提升轉換率 40%。</p>
+          </div>
+        </div>
+        <div class="work-card fade-in" data-category="brand">
+          <div class="work-img" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">
+            <div class="work-overlay"><button class="work-view-btn" data-work="1">查看詳情</button></div>
+            <span class="work-num">02</span>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">品牌設計</span>
+            <h3 class="work-title">咖啡品牌視覺識別</h3>
+            <p class="work-desc">從 Logo 到包裝，打造完整的品牌識別系統。</p>
+          </div>
+        </div>
+        <div class="work-card fade-in" data-category="app">
+          <div class="work-img" style="background:linear-gradient(135deg,#06b6d4,#3b82f6)">
+            <div class="work-overlay"><button class="work-view-btn" data-work="2">查看詳情</button></div>
+            <span class="work-num">03</span>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">應用程式</span>
+            <h3 class="work-title">健康追蹤 App UI</h3>
+            <p class="work-desc">以使用者為中心設計的健康管理應用程式介面。</p>
+          </div>
+        </div>
+        <div class="work-card fade-in" data-category="web">
+          <div class="work-img" style="background:linear-gradient(135deg,#10b981,#059669)">
+            <div class="work-overlay"><button class="work-view-btn" data-work="3">查看詳情</button></div>
+            <span class="work-num">04</span>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">網頁設計</span>
+            <h3 class="work-title">數位藝術展覽網站</h3>
+            <p class="work-desc">沉浸式藝術展覽線上平台，結合動態視覺效果。</p>
+          </div>
+        </div>
+        <div class="work-card fade-in" data-category="brand">
+          <div class="work-img" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)">
+            <div class="work-overlay"><button class="work-view-btn" data-work="4">查看詳情</button></div>
+            <span class="work-num">05</span>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">品牌設計</span>
+            <h3 class="work-title">時尚品牌年度視覺</h3>
+            <p class="work-desc">季節性視覺主題設計，涵蓋線上線下各類媒體。</p>
+          </div>
+        </div>
+        <div class="work-card fade-in" data-category="app">
+          <div class="work-img" style="background:linear-gradient(135deg,#f97316,#fbbf24)">
+            <div class="work-overlay"><button class="work-view-btn" data-work="5">查看詳情</button></div>
+            <span class="work-num">06</span>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">應用程式</span>
+            <h3 class="work-title">旅遊規劃 App 原型</h3>
+            <p class="work-desc">互動式旅遊體驗規劃工具，榮獲設計競賽優選。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-bg-text" aria-hidden="true">WORKS</div>
+    <!-- Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal" id="modal">
+        <button class="modal-close" id="modalClose" aria-label="關閉">✕</button>
+        <div class="modal-img" id="modalImg"></div>
+        <div class="modal-body">
+          <span class="modal-cat" id="modalCat"></span>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-tags" id="modalTags"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">技能專長</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-col fade-in">
+          <h3 class="skills-cat-title">設計工具</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-head"><span class="skill-name">Figma</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-head"><span class="skill-name">Adobe Illustrator</span><span
+                  class="skill-pct">88%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="88"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-head"><span class="skill-name">Adobe Photoshop</span><span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-head"><span class="skill-name">After Effects</span><span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="70"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-col fade-in">
+          <h3 class="skills-cat-title">前端開發</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-head"><span class="skill-name">HTML / CSS</span><span class="skill-pct">92%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="92"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-head"><span class="skill-name">JavaScript</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-head"><span class="skill-name">React</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="78"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-head"><span class="skill-name">TypeScript</span><span class="skill-pct">72%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="72"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="skills-tags fade-in">
+        <h3 class="skills-cat-title" style="text-align:center;margin-bottom:1.5rem">其他專長</h3>
+        <div class="tag-cloud">
+          <span class="skill-tag">使用者研究</span><span class="skill-tag">品牌策略</span><span class="skill-tag">設計思考</span>
+          <span class="skill-tag">Wireframing</span><span class="skill-tag">Motion Design</span><span
+            class="skill-tag">版面排版</span>
+          <span class="skill-tag">色彩理論</span><span class="skill-tag">字型設計</span><span
+            class="skill-tag">Prototyping</span>
+          <span class="skill-tag">SEO</span><span class="skill-tag">跨團隊協作</span><span class="skill-tag">敏捷開發</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-bg-text" aria-hidden="true">SKILLS</div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">聯絡我</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <p class="contact-intro">有任何合作機會或想法，歡迎隨時與我聯繫。我很期待聽到你的故事！</p>
+          <div class="contact-links">
+            <a href="mailto:your@email.com" class="contact-link"><span
+                class="contact-icon">✉</span><span>your@email.com</span></a>
+            <a href="https://github.com/" target="_blank" class="contact-link"><span
+                class="contact-icon">⌥</span><span>GitHub</span></a>
+            <a href="https://linkedin.com/" target="_blank" class="contact-link"><span
+                class="contact-icon">◈</span><span>LinkedIn</span></a>
+          </div>
+        </div>
+        <form class="contact-form fade-in" id="contactForm">
+          <div class="form-group">
+            <label for="formName">姓名</label>
+            <input type="text" id="formName" name="name" placeholder="你的名字" required />
+          </div>
+          <div class="form-group">
+            <label for="formEmail">Email</label>
+            <input type="email" id="formEmail" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="formMsg">訊息</label>
+            <textarea id="formMsg" name="message" rows="5" placeholder="告訴我你的想法..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary">送出訊息 →</button>
+        </form>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>© 2026 Your Name · All rights reserved · Crafted with ✦</p>
+    </footer>
+    <div class="section-bg-text" aria-hidden="true">CONTACT</div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
