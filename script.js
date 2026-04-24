@@ -99,7 +99,8 @@ function initTyping() {
     'UI/UX 設計師',
     '前端開發者',
     '視覺藝術創作者',
-    '品牌設計師'
+    '品牌設計師',
+    '兔子愛好者 🐰'
   ];
   let  tIdx = 0, cIdx = 0, isDeleting = false;
 

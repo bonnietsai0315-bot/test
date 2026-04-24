@@ -4,12 +4,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>我的個人網站 | 創作者 · 設計師</title>
+  <title>Bonnie Tsai | 創作者 · 設計師</title>
   <meta name="description" content="個人網站，展示個人經歷、作品集與技能。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Space+Grotesk:wght@400;500;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -18,7 +18,16 @@
 
   <!-- Nav -->
   <nav id="navbar">
-    <div class="nav-logo">Portfolio</div>
+    <div class="nav-logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22v-3M8 22v-5M16 22v-5M12 11c-2.5 0-4.5 2-4.5 4.5v1.5h9v-1.5C16.5 13 14.5 11 12 11z"/>
+        <path d="M9 11V5c0-1.7 1.3-3 3-3s3 1.3 3 3v6"/>
+        <path d="M10 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" />
+        <circle cx="10" cy="14" r="1" fill="currentColor" stroke="none" />
+        <circle cx="14" cy="14" r="1" fill="currentColor" stroke="none" />
+      </svg>
+      Bonnie
+    </div>
     <ul class="nav-links">
       <li><a href="#hero">首頁</a></li>
       <li><a href="#about">關於我</a></li>
@@ -32,19 +41,25 @@
 
   <!-- Hero -->
   <section id="hero">
-    <div class="parallax-layer layer-geo-1" data-speed="0.3">
-      <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="300" cy="300" r="280" fill="none" stroke="rgba(99,102,241,0.12)" stroke-width="1" />
-        <circle cx="300" cy="300" r="200" fill="none" stroke="rgba(99,102,241,0.08)" stroke-width="1" />
-        <circle cx="300" cy="300" r="120" fill="none" stroke="rgba(99,102,241,0.05)" stroke-width="1" />
+    <!-- 視差大兔子線條 (圖二風格：時尚輪廓) -->
+    <div class="parallax-layer layer-geo-1" data-speed="0.2">
+      <svg viewBox="0 0 400 400" width="80vw" height="80vh" style="opacity:0.2;" xmlns="http://www.w3.org/2000/svg">
+        <!-- 兔子耳朵 -->
+        <path d="M150,150 C120,60 170,20 200,80 C230,20 280,60 250,150" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+        <!-- 兔子臉部輪廓 -->
+        <path d="M150,150 C100,160 80,220 120,280 C160,340 240,340 280,280 C320,220 300,160 250,150 Z" fill="none" stroke="var(--accent)" stroke-width="3"/>
+        <!-- 眼睛 -->
+        <ellipse cx="170" cy="220" rx="6" ry="12" fill="var(--accent)" />
+        <ellipse cx="230" cy="220" rx="6" ry="12" fill="var(--accent)" />
+        <!-- 鼻子 -->
+        <circle cx="200" cy="250" r="5" fill="var(--accent-2)" />
+        <!-- 星星點綴 -->
+        <path d="M300,80 L310,100 L330,105 L315,120 L320,140 L300,130 L280,140 L285,120 L270,105 L290,100 Z" fill="none" stroke="var(--accent-2)" stroke-width="2"/>
+        <circle cx="100" cy="100" r="3" fill="var(--accent-2)" />
+        <circle cx="350" cy="250" r="4" fill="var(--accent)" />
       </svg>
     </div>
-    <div class="parallax-layer layer-geo-2" data-speed="0.5">
-      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <polygon points="200,20 380,380 20,380" fill="none" stroke="rgba(245,158,11,0.1)" stroke-width="1" />
-        <polygon points="200,80 320,320 80,320" fill="none" stroke="rgba(245,158,11,0.06)" stroke-width="1" />
-      </svg>
-    </div>
+
     <div class="hero-content">
       <p class="hero-greeting reveal">你好，我是</p>
       <h1 class="hero-name reveal">
@@ -59,6 +74,7 @@
         <a href="#contact" class="btn-outline">聯絡我</a>
       </div>
     </div>
+    
     <div class="scroll-indicator">
       <span class="scroll-text">Scroll</span>
       <div class="scroll-arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -66,16 +82,27 @@
             stroke-linejoin="round" />
         </svg></div>
     </div>
-    <div class="geo-float geo-1"></div>
-    <div class="geo-float geo-2"></div>
-    <div class="geo-float geo-3"></div>
+
+    <!-- 漂浮星星與點綴 -->
+    <div class="geo-float geo-1">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-2)" stroke-width="2"><path d="M12 2L15 9L22 9L16 14L18 21L12 17L6 21L8 14L2 9L9 9Z"/></svg>
+    </div>
+    <div class="geo-float geo-2">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>
+    </div>
+    <div class="geo-float geo-3">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1"><path d="M12 2L15 9L22 9L16 14L18 21L12 17L6 21L8 14L2 9L9 9Z"/></svg>
+    </div>
   </section>
 
   <!-- About -->
   <section id="about">
     <div class="section-container">
       <div class="section-header">
-        <span class="section-tag">About</span>
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2L15 9L22 9L16 14L18 21L12 17L6 21L8 14L2 9L9 9Z"/></svg>
+          About
+        </span>
         <h2 class="section-title">關於我</h2>
       </div>
       <div class="about-grid">
@@ -83,17 +110,22 @@
           <div class="about-avatar">
             <div class="avatar-ring"></div>
             <div class="avatar-inner">
+              <!-- 兔子頭像插畫 -->
               <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="100" cy="80" r="40" fill="rgba(99,102,241,0.6)" />
-                <ellipse cx="100" cy="165" rx="60" ry="40" fill="rgba(99,102,241,0.4)" />
+                <circle cx="100" cy="100" r="100" fill="var(--bg-2)" />
+                <path d="M100,90 C80,40 110,20 130,50 C150,20 180,40 160,90" fill="none" stroke="var(--accent)" stroke-width="8" stroke-linecap="round" transform="translate(-30, 0)"/>
+                <circle cx="100" cy="120" r="50" fill="#fff" stroke="var(--accent)" stroke-width="4"/>
+                <circle cx="85" cy="110" r="6" fill="var(--text)" />
+                <circle cx="115" cy="110" r="6" fill="var(--text)" />
+                <path d="M95,125 Q100,135 105,125" fill="none" stroke="var(--accent-2)" stroke-width="3" stroke-linecap="round"/>
               </svg>
             </div>
           </div>
-          <div class="avatar-badge"><span>✦</span> 歡迎來到我的網站</div>
+          <div class="avatar-badge"><span>✦</span> 兔子愛好者 & 設計師</div>
         </div>
         <div class="about-text fade-in">
-          <p class="about-intro">我是一位充滿熱情的<strong>創作者 / 設計師 / 開發者</strong>，喜歡用視覺語言說故事，將想法轉化為令人印象深刻的作品。</p>
-          <p class="about-desc">目前專注於網頁設計、UI/UX 與前端開發。我相信好的設計不只是美麗的外表，更是能解決問題、帶來價值的工具。</p>
+          <p class="about-intro">我是一位充滿熱情的<strong>創作者 / 設計師 / 開發者</strong>，喜歡用溫暖的視覺語言說故事，將想法轉化為令人印象深刻的作品。</p>
+          <p class="about-desc">目前專注於網頁設計、UI/UX 與前端開發。我相信好的設計不只是美麗的外表，更是能解決問題、帶來價值的工具。靈感經常來自於生活中那些微小而可愛的事物。</p>
           <div class="about-stats">
             <div class="stat-item"><span class="stat-number" data-target="5">0</span><span class="stat-label">年經驗</span>
             </div>
@@ -112,7 +144,10 @@
   <section id="experience">
     <div class="section-container">
       <div class="section-header">
-        <span class="section-tag">Journey</span>
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2L15 9L22 9L16 14L18 21L12 17L6 21L8 14L2 9L9 9Z"/></svg>
+          Journey
+        </span>
         <h2 class="section-title">個人經歷</h2>
       </div>
       <div class="timeline">
@@ -165,7 +200,10 @@
   <section id="works">
     <div class="section-container">
       <div class="section-header">
-        <span class="section-tag">Portfolio</span>
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2L15 9L22 9L16 14L18 21L12 17L6 21L8 14L2 9L9 9Z"/></svg>
+          Portfolio
+        </span>
         <h2 class="section-title">作品集</h2>
       </div>
       <div class="works-filter">
@@ -175,8 +213,9 @@
         <button class="filter-btn" data-filter="app">應用程式</button>
       </div>
       <div class="works-grid" id="worksGrid">
+        <!-- JS 動態生成卡片，但為保持靜態相容性，這裡直接寫 HTML -->
         <div class="work-card fade-in" data-category="web">
-          <div class="work-img" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)">
+          <div class="work-img" style="background:linear-gradient(135deg,#ffb6c1,#ff69b4)">
             <div class="work-overlay"><button class="work-view-btn" data-work="0">查看詳情</button></div>
             <span class="work-num">01</span>
           </div>
@@ -187,7 +226,7 @@
           </div>
         </div>
         <div class="work-card fade-in" data-category="brand">
-          <div class="work-img" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">
+          <div class="work-img" style="background:linear-gradient(135deg,#add8e6,#87ceeb)">
             <div class="work-overlay"><button class="work-view-btn" data-work="1">查看詳情</button></div>
             <span class="work-num">02</span>
           </div>
@@ -198,7 +237,7 @@
           </div>
         </div>
         <div class="work-card fade-in" data-category="app">
-          <div class="work-img" style="background:linear-gradient(135deg,#06b6d4,#3b82f6)">
+          <div class="work-img" style="background:linear-gradient(135deg,#ffe4e1,#ffb6c1)">
             <div class="work-overlay"><button class="work-view-btn" data-work="2">查看詳情</button></div>
             <span class="work-num">03</span>
           </div>
@@ -209,7 +248,7 @@
           </div>
         </div>
         <div class="work-card fade-in" data-category="web">
-          <div class="work-img" style="background:linear-gradient(135deg,#10b981,#059669)">
+          <div class="work-img" style="background:linear-gradient(135deg,#e0ffff,#afeeee)">
             <div class="work-overlay"><button class="work-view-btn" data-work="3">查看詳情</button></div>
             <span class="work-num">04</span>
           </div>
@@ -220,7 +259,7 @@
           </div>
         </div>
         <div class="work-card fade-in" data-category="brand">
-          <div class="work-img" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)">
+          <div class="work-img" style="background:linear-gradient(135deg,#f0f8ff,#b0e0e6)">
             <div class="work-overlay"><button class="work-view-btn" data-work="4">查看詳情</button></div>
             <span class="work-num">05</span>
           </div>
@@ -231,7 +270,7 @@
           </div>
         </div>
         <div class="work-card fade-in" data-category="app">
-          <div class="work-img" style="background:linear-gradient(135deg,#f97316,#fbbf24)">
+          <div class="work-img" style="background:linear-gradient(135deg,#fff0f5,#ffb6c1)">
             <div class="work-overlay"><button class="work-view-btn" data-work="5">查看詳情</button></div>
             <span class="work-num">06</span>
           </div>
@@ -263,12 +302,18 @@
   <section id="skills">
     <div class="section-container">
       <div class="section-header">
-        <span class="section-tag">Expertise</span>
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2L15 9L22 9L16 14L18 21L12 17L6 21L8 14L2 9L9 9Z"/></svg>
+          Expertise
+        </span>
         <h2 class="section-title">技能專長</h2>
       </div>
       <div class="skills-grid">
         <div class="skills-col fade-in">
-          <h3 class="skills-cat-title">設計工具</h3>
+          <h3 class="skills-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2L2 7L12 12L22 7L12 2Z"/><path d="M2 17L12 22L22 17"/><path d="M2 12L12 17L22 12"/></svg>
+            設計工具
+          </h3>
           <div class="skill-list">
             <div class="skill-item">
               <div class="skill-head"><span class="skill-name">Figma</span><span class="skill-pct">95%</span></div>
@@ -300,7 +345,10 @@
           </div>
         </div>
         <div class="skills-col fade-in">
-          <h3 class="skills-cat-title">前端開發</h3>
+          <h3 class="skills-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M16 18L22 12L16 6"/><path d="M8 6L2 12L8 18"/></svg>
+            前端開發
+          </h3>
           <div class="skill-list">
             <div class="skill-item">
               <div class="skill-head"><span class="skill-name">HTML / CSS</span><span class="skill-pct">92%</span></div>
@@ -330,7 +378,7 @@
         </div>
       </div>
       <div class="skills-tags fade-in">
-        <h3 class="skills-cat-title" style="text-align:center;margin-bottom:1.5rem">其他專長</h3>
+        <h3 class="skills-cat-title" style="justify-content:center;margin-bottom:1.5rem">其他專長</h3>
         <div class="tag-cloud">
           <span class="skill-tag">使用者研究</span><span class="skill-tag">品牌策略</span><span class="skill-tag">設計思考</span>
           <span class="skill-tag">Wireframing</span><span class="skill-tag">Motion Design</span><span
@@ -348,19 +396,34 @@
   <section id="contact">
     <div class="section-container">
       <div class="section-header">
-        <span class="section-tag">Let's Talk</span>
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2L15 9L22 9L16 14L18 21L12 17L6 21L8 14L2 9L9 9Z"/></svg>
+          Let's Talk
+        </span>
         <h2 class="section-title">聯絡我</h2>
       </div>
       <div class="contact-grid">
         <div class="contact-info fade-in">
           <p class="contact-intro">有任何合作機會或想法，歡迎隨時與我聯繫。我很期待聽到你的故事！</p>
           <div class="contact-links">
-            <a href="mailto:your@email.com" class="contact-link"><span
-                class="contact-icon">✉</span><span>your@email.com</span></a>
-            <a href="https://github.com/" target="_blank" class="contact-link"><span
-                class="contact-icon">⌥</span><span>GitHub</span></a>
-            <a href="https://linkedin.com/" target="_blank" class="contact-link"><span
-                class="contact-icon">◈</span><span>LinkedIn</span></a>
+            <a href="mailto:your@email.com" class="contact-link">
+              <span class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </span>
+              <span>your@email.com</span>
+            </a>
+            <a href="https://github.com/" target="_blank" class="contact-link">
+              <span class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </span>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="contact-link">
+              <span class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </span>
+              <span>LinkedIn</span>
+            </a>
           </div>
         </div>
         <form class="contact-form fade-in" id="contactForm">
@@ -380,8 +443,20 @@
         </form>
       </div>
     </div>
+    
+    <!-- Footer 與跑動的小兔子 -->
     <footer class="footer">
-      <p>© 2026 Your Name · All rights reserved · Crafted with ✦</p>
+      <div class="footer-rabbit-track">
+        <!-- 跑動的小兔 SVG -->
+        <svg class="running-rabbit" viewBox="0 0 100 100" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20,70 Q40,50 60,70 T90,70" />
+          <path d="M60,70 C70,40 40,20 30,50" />
+          <path d="M30,30 L20,10" />
+          <path d="M40,30 L35,10" />
+          <circle cx="25" cy="40" r="3" fill="var(--accent)" stroke="none"/>
+        </svg>
+      </div>
+      <p>© 2026 Bonnie Tsai · All rights reserved · Crafted with 🐰</p>
     </footer>
     <div class="section-bg-text" aria-hidden="true">CONTACT</div>
   </section>
